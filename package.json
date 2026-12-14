@@ -1,0 +1,17 @@
+{
+  "name": "pluggins-claude-code-prime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repositorios clave para proyectos",
+  "engines": {
+    "node": ">=22.22.2 <23 || >=24.0.0 <27"
+  },
+  "scripts": {
+    "omniroute": "omniroute",
+    "start": "omniroute",
+    "omniroute:reset-password": "omniroute-reset-password"
+  },
+  "dependencies": {
+    "omniroute": "^3.8.55"
+  }
+}
