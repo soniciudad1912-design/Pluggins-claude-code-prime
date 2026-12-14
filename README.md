@@ -24,3 +24,14 @@ curl http://localhost:20128/v1/chat/completions \
 ```
 
 Si olvidas la contraseña del dashboard: `npm run omniroute:reset-password`.
+
+### Usar Claude Code a través de OmniRoute (en tu máquina)
+
+```bash
+./start-local.sh --solo   # 1ª vez: arranca OmniRoute; abre http://127.0.0.1:20128,
+                          # conecta proveedores y crea una API key
+echo "OMNIROUTE_API_KEY=tu_key" > .env   # .env no se sube a git
+./start-local.sh          # arranca OmniRoute (si no corre) y abre Claude Code por él
+```
+
+Para detener OmniRoute: `kill $(cat .omniroute.pid)`.
