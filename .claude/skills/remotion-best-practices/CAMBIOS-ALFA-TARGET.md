@@ -1,0 +1,1 @@
+Cambio de Alfa Target (24 dic 2026): se reescribió la descripción del encabezado (la original decía solo 'Router for all Remotion skills') para que Claude sepa cuándo usarla, y 'version' pasó a 'metadata.version'. Fuente: github.com/remotion-dev/skills. Licencia de Remotion: gratis para equipos de hasta 3 personas (remotion.dev/docs/license).
